@@ -1,13 +1,13 @@
 {
-    "version": "2026-11-29-a575ac2",
+    "version": "2026-11-29-06bff4f",
     "description": "PlayStation 4 emulator for Windows, Linux and macOS (development version)",
     "homepage": "https://shadps4.net/",
     "license": {
         "identifier": "GPL-2.0-only",
         "url": "https://github.com/shadps4-emu/shadPS4/blob/main/LICENSE"
     },
-    "url": "https://github.com/shadps4-emu/shadPS4/releases/download/Pre-release-shadPS4-2026-11-29-a575ac2843da28a7e7cf2d066a5d79650a195a4c/shadps4-win64-sdl-2026-11-29-a575ac2.zip",
-    "hash": "9e54731513b543593cd904e23601e7092f5cae6e8836fb8327fb5de1eb2965de",
+    "url": "https://github.com/shadps4-emu/shadPS4/releases/download/Pre-release-shadPS4-2026-11-29-06bff4f21d8894a58db7b0205a1eb8f10e95835f/shadps4-win64-sdl-2026-11-29-06bff4f.zip",
+    "hash": "f44fdc5fe42111782bb40f72ba88c9db6d4c51ffddd6a312bc020426082a6f05",
     "bin": "shadPS4.exe",
     "shortcuts": [
         [
