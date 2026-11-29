@@ -1,21 +1,21 @@
 {
-    "version": "1.8.7-beta",
-    "description": "Frame time capture and analysis tool for gaming (development version)",
+    "version": "1.9.2.1-beta",
+    "description": "CapFrameX development build for capturing and analyzing game frame times.",
     "homepage": "https://www.capframex.com/",
     "license": {
         "identifier": "MIT",
         "url": "https://github.com/CXWorld/CapFrameX/blob/master/LICENSE"
     },
-    "notes": [
-        "ATTENTION: CapFrameX requires .NET 9.0 Desktop Runtime and Visual C++ 2015-2022 Redistributable.",
-        "The application will check for these dependencies on startup.",
-        "Note: If the autoupdate fails due to upstream asset naming changes, check the GitHub releases page manually."
-    ],
+    "notes": "Requires the x64 .NET 10 Desktop Runtime and x64 Visual C++ 2015-2022 Redistributable.",
     "suggest": {
         "Microsoft Visual C++ Runtime 2022": "extras/vcredist2022"
     },
-    "url": "https://github.com/CXWorld/CapFrameX/releases/download/v1.8.7_beta/release_1.8.7_.7_portable.zip",
-    "hash": "912b97cd10f2d802e4a1b12b35b0aa83ecbc8e55237227768e00eae0feabdd1e",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/CXWorld/CapFrameX/releases/download/v1.9.2_beta/CapFrameX_1.9.2.1_Beta_Portable.zip",
+            "hash": "ed241200507f362113946c9e58df1cbd286525b7701596e135e3ebb858faf48b"
+        }
+    },
     "bin": "CapFrameX.exe",
     "shortcuts": [
         [
@@ -27,10 +27,17 @@
     "checkver": {
         "url": "https://api.github.com/repos/CXWorld/CapFrameX/releases?per_page=20",
         "jsonpath": "$[?(@.prerelease == true)].assets[?(@.name =~ /portable/i)].browser_download_url",
-        "regex": "download/v(?<ver>[\\d.]+)_beta/(?<file>(?:beta|release)_[\\d._]+_portable\\.zip)",
-        "replace": "${ver}-beta"
+        "regex": "(?i)/download/(?<tag>[^/]+)/(?<file>CapFrameX_(?<build>\\d+(?:\\.\\d+)+)_Beta_Portable\\.zip)",
+        "replace": "${build}-beta"
     },
     "autoupdate": {
-        "url": "https://github.com/CXWorld/CapFrameX/releases/download/v$matchVer_beta/$matchFile"
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/CXWorld/CapFrameX/releases/download/$matchTag/$matchFile"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
     }
 }
