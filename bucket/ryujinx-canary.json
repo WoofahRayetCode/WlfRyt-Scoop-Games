@@ -1,5 +1,5 @@
 {
-    "version": "1.4.2",
+    "version": "1.4.4",
     "description": "A simple, experimental Nintendo Switch emulator",
     "homepage": "https://ryujinx.app/",
     "license": {
@@ -15,8 +15,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ewigl/ryubing-canary-mirror/releases/download/1.4.2/ryujinx-canary-1.4.2-win_x64.7z",
-            "hash": "78b8455590c39013e9796e8a9bb86467458d9a7f85af761a20cfb008c8dcc5e4"
+            "url": "https://github.com/ewigl/ryubing-canary-mirror/releases/download/1.4.4/ryujinx-canary-1.4.4-win_x64.7z",
+            "hash": "6db4d112b7760389e047e669b0138bd4fe2f5df1e346cb7034553a01714eec7d"
         }
     },
     "extract_dir": "publish",
