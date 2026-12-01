@@ -1,5 +1,5 @@
 {
-    "version": "0.0.44-20682",
+    "version": "0.0.44-20683",
     "description": "Open-source Sony PlayStation 3 emulator",
     "homepage": "https://rpcs3.net/",
     "license": {
@@ -15,8 +15,8 @@
     "suggest": {
         "Microsoft Visual C++ Runtime 2022": "extras/vcredist2022"
     },
-    "url": "https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-df28607d0bab0a298fc35bc07bbe7d40e01e7e38/rpcs3-v0.0.44-20682-df28607d_win64_msvc.7z",
-    "hash": "80885e532c09d907328e064a89d601c7fe387b47932e34473eb5a4976ffdf570",
+    "url": "https://github.com/RPCS3/rpcs3-binaries-win/releases/download/build-26c0f450b42c28a9fe745fdfe8ff4246543a36c5/rpcs3-v0.0.44-20683-26c0f450_win64_msvc.7z",
+    "hash": "063b656739e9997bb2b7f6aaa61c2eaead9106d2542b09dfaaa091506872a14c",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\")) {",
         "   New-Item \"$persist_dir\" -ItemType Directory | Out-Null",
