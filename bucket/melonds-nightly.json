@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.07-7a2b31790f2d42010a21953e2d8762e9dbbf8f14",
+    "version": "2026.12.10-068ef39083b4983819ee4ee25c748ff4be59f049",
     "description": "A Nintendo DS emulator aiming for fast and accurate emulation (Nightly builds)",
     "homepage": "http://melonds.kuribo64.net/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
             "url": "https://nightly.link/melonDS-emu/melonDS/workflows/build-windows/master/melonDS-windows-x86_64.zip",
-            "hash": "8be5d6594ab3a83907a8faddb6ee6c9696c284a4bcdf88029e519cfbdcd92885"
+            "hash": "72d77ae1a2abd03543fa739933f38becae6fab5a9624d630e9f0c908aa265cd6"
         }
     },
     "installer": {
